@@ -1,7 +1,9 @@
 # Selectazzz
 
 Site for Carlo De Marchis's vinyl selector sets (Carlo's Turntables), served at
-https://selectazzz.carlodemarchis.it (GitHub Pages from `docs/`).
+https://selectazzz.carlodemarchis.it, hosted on **Cloudflare Pages** (project `selectazzz`, from `docs/`)
+since 2026-12-04: GitHub Pages never issued the HTTPS certificate. GoDaddy CNAME `selectazzz` ->
+`selectazzz.pages.dev`. The GitHub Pages settings are left as they are; don't touch them.
 
 ## Add a date
 
@@ -12,7 +14,8 @@ Edit `gigs` in `data.json` (`date` is `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when t
 python3 build.py      # docs/index.html, copies site.css, favicon.svg, og.jpg, img/
 ```
 
-Commit and push; Pages serves `docs/`. On CSS changes bump `css_version` in `site.json`.
+Commit and push, then publish with `tools/deploy.sh` (rebuild + `wrangler pages deploy docs --force`):
+a git push alone does NOT update the live site. On CSS changes bump `css_version` in `site.json`.
 
 ## Records (Discogs)
 
