@@ -542,6 +542,14 @@
       "note": "Thursday residency: the many roads of funk and a few of his new tracks",
       "src": "carlo",
       "residency": true
+    },
+    {
+      "date": "2026-12-10",
+      "venue": "Tono Metzger",
+      "place": "Torino",
+      "note": "Thursday residency",
+      "src": "carlo",
+      "residency": true
     }
   ],
   "photos": [
@@ -678,9 +686,8 @@
     "since": "January 2026",
     "rule": "Every Thursday except the first of the month, on average. Four hours of vinyl and digital.",
     "url": "https://www.instagram.com/p/DfB7Xw7AGKq/",
-    "confirmed": [
-      "2026-12-10"
-    ]
+    "confirmed": [],
+    "show_next": false
   },
   "fanzine": {
     "name": "Abe Murakami Substack",

@@ -95,6 +95,12 @@ def residency():
     if not r:
         return ""
     n = sum(1 for g in DATA["gigs"] if g.get("residency"))
+    if r.get("show_next") is False:  # no upcoming date announced (Tono ended the residency, Dec 2026)
+        return f"""<div class="res">
+  <p class="m">Residency · since {e(r['since'])}</p>
+  <p class="rv"><a href="{e(r['url'])}" target="_blank" rel="noopener">{e(r['venue'])}</a>, {e(r['place'])}</p>
+  <p class="rr">{e(r['rule'])} {n} Thursdays so far.</p>
+</div>"""
     return f"""<div class="res">
   <p class="m">Residency · since {e(r['since'])}</p>
   <p class="rv"><a href="{e(r['url'])}" target="_blank" rel="noopener">{e(r['venue'])}</a>, {e(r['place'])}</p>
