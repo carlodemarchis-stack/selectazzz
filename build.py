@@ -304,7 +304,7 @@ def page(theme):
 </main>
 <footer class="m">
   <span>© Carlo De Marchis</span>
-  <a href="https://carlodemarchis.it/">carlodemarchis.it</a>
+  <a class="home" href="https://carlodemarchis.it/">← carlodemarchis.it</a>
 </footer>
 </body>
 </html>

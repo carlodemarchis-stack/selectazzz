@@ -122,6 +122,8 @@ figcaption a:hover { color: var(--ink); }
 
 footer { display: flex; justify-content: space-between; gap: 12px; padding-top: 40px; padding-bottom: 48px; color: var(--mute); }
 footer a { text-decoration: none; }
+footer a.home { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+footer a.home:hover { color: var(--hot); }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 32px; }
